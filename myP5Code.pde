@@ -1,7 +1,7 @@
 //🟢Setup Procedure - Runs Once to Set The Canvas
 void setup() {
     size(400, 400); 
-    background(255,255,255,100);
+    background(0,0,255);
 }
 
 
@@ -11,19 +11,30 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
-  
+  fill(0,255,0)
   // The ground
-  rect(0, 300, 400, 100);  
 
+  rect(0, 300, 400, 100);  
+  fill(255,255,0)
   // The sun
   ellipse(80, 64, 100, 100);  
-
+  fill(255,255,255)
   // The snowman
-  ellipse(200, 300, 150, 150);
-  ellipse(200, 200, 100, 100);
-  ellipse(200, 120, 75, 75);
-  
-
+  ellipse(200, 300, 75, 75);
+  ellipse(200, 250, 50, 50);
+  ellipse(200, 220, 35, 35);
+    // The snowman 2
+  ellipse(350, 300, 150, 150);
+  ellipse(350, 200, 100, 100);
+  ellipse(350, 120, 75, 75);
+   // The snowman 3
+  ellipse(70, 300, 150, 150);
+  ellipse(70, 200, 100, 100);
+  ellipse(70, 120, 75, 75);
+  fill(255,0,0)
+  /// Heart
+  triangle(200,90,190,85)
+  triangle(200,90,210,85)
 }
 
 //🟡Extra FUN Features Ms. Hall Added
